@@ -1,0 +1,96 @@
+ata fetched: {"updated":1747219444443,"country":"Turkey","countryInfo":{"_id":792,"iso2":"TR","iso3":"TUR","lat":39,"long":35,"flag":"https://disease.sh/assets/img/flags/tr.png"},"cases":17232066,"todayCases":0,"deaths":102174,"todayDeaths":0,"recovered":0,"todayRecovered":0,"active":17129892,"critical":0,"casesPerOneMillion":201399,"deathsPerOneMillion":1194,"tests":162743369,"testsPerOneMillion":1902052,"population":85561976,"continent":"Asia","oneCasePerPeople":5,"oneDeathPerPeople":837,"oneTestPerPeople":1,"activePerOneMillion":200204.49,"recoveredPerOneMillion":0,"criticalPerOneMillion":0}
+[2025-05-14T21:31:22.505182400] Veri çekildi: Vaka=17232066, Ölüm=102174, İyileşen=0
+[2025-05-14T21:43:04.810760100] Veri çekildi: Vaka=17232066, Ölüm=102174, İyileşen=0
+[2025-05-14T21:43:06.606176500] HATA: U+0130 ('Idot') is not available in the font Helvetica, encoding: WinAnsiEncoding
+[2025-05-14T21:52:17.775208400] Veri çekildi: Vaka=17232066, Ölüm=102174, İyileşen=0
+[2025-05-14T21:52:18.145249400] PDF raporu oluşturuldu.
+[2025-05-14T21:56:45.161130600] Veri çekildi: Vaka=17232066, Ölüm=102174, İyileşen=0
+[2025-05-14T21:56:45.540302] PDF raporu oluşturuldu.
+[2025-05-15T17:43:23.722] HATA: Server returned HTTP response code: 403 for URL: https://disease.sh/v3/covid-19/countries/TUR
+[2025-05-15T17:45:42.146] HATA: Server returned HTTP response code: 403 for URL: https://disease.sh/v3/covid-19/countries/TUR
+[2025-05-15T17:50:25.428] HATA: disease.sh
+[2025-05-15T17:59:40.837] HATA: disease.sh
+[2025-05-15T18:02:11.333] Veri �ekildi: Vaka=17232066, �l�m=102174, �yile�en=0
+[2025-05-15T18:02:11.748] PDF raporu olu�turuldu.
+[2025-05-15T18:14:34.482] Veri �ekildi: �lke=turkey, Tarih=5/12/21, Vaka=5072462, �l�m=43821, �yile�en=4801291
+[2025-05-15T18:14:34.631] PDF raporu olu�turuldu: reports/CovidReport_turkey_5-12-21.pdf
+[2025-05-15T18:17:48.055] Veri �ekildi: �lke=turkey, Tarih=9/12/21, Vaka=6658251, �l�m=59886, �yile�en=0
+[2025-05-15T18:17:48.190] PDF raporu olu�turuldu: reports/CovidReport_turkey_9-12-21.pdf
+[2025-05-15T18:18:57.423] Veri �ekildi: �lke=turkey, Tarih=5 12 21, Vaka=0, �l�m=0, �yile�en=0
+[2025-05-15T18:18:57.559] PDF raporu olu�turuldu: reports/CovidReport_turkey_5 12 21.pdf
+[2025-05-15T18:21:55.716] Veri �ekildi: �lke=germany, Tarih=12 12 21, Vaka=0, �l�m=0, �yile�en=0
+[2025-05-15T18:21:55.841] PDF raporu olu�turuldu: reports/CovidReport_germany_12 12 21.pdf
+[2025-05-15T18:45:33.077] Veri �ekildi: �lke=turkey, Tarih=12 9 21, Vaka=0, �l�m=0, �yile�en=0
+[2025-05-15T18:45:33.218] PDF raporu olu�turuldu: reports/CovidReport_turkey_12 9 21.pdf
+[2025-05-15T18:52:48.764] HATA: disease.sh
+[2025-05-15T18:53:55.437] HATA: disease.sh
+[2025-05-15T18:54:20.804] HATA: disease.sh
+[2025-05-15T18:59:00.430] Veri �ekildi: �lke=turkey, Tarih=09/07/21, Vaka=0, �l�m=0, �yile�en=0
+[2025-05-15T18:59:00.580] PDF raporu olu�turuldu: reports/CovidReport_turkey_09-07-21.pdf
+[2025-05-15T19:10:09.695] Veri �ekildi: �lke=turkey, Tarih=4/1/21, Vaka=3357988, �l�m=31713, �yile�en=3035043
+[2025-05-15T19:10:31.433] PDF raporu olu�turuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-15T19:18:16.697] Veri �ekildi: �lke=turkey, Tarih=04/01/21, Vaka=0, �l�m=0, �yile�en=0
+[2025-05-15T19:18:16.836] PDF raporu olu�turuldu: reports/CovidReport_turkey_04-01-21.pdf
+[2025-05-15T19:20:42.648] Veri �ekildi: �lke=turkey, Tarih=04/01/21, Vaka=0, �l�m=0, �yile�en=0
+[2025-05-15T19:20:42.786] PDF raporu olu�turuldu: reports/CovidReport_turkey_04-01-21.pdf
+[2025-05-15T19:22:02.019] Veri �ekildi: �lke=turkey, Tarih=4/1/21, Vaka=3357988, �l�m=31713, �yile�en=3035043
+[2025-05-15T19:22:02.452] PDF raporu olu�turuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-15T19:24:44.165] Veri �ekildi: �lke=turkey, Tarih=4/1/2021, Vaka=0, �l�m=0, �yile�en=0
+[2025-05-15T19:24:44.311] PDF raporu olu�turuldu: reports/CovidReport_turkey_4-1-2021.pdf
+[2025-05-15T19:27:22.046] Veri �ekildi: �lke=turkey, Tarih=4/1/21, Vaka=3357988, �l�m=31713, �yile�en=3035043
+[2025-05-15T19:27:25.325] PDF raporu olu�turuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-15T21:30:15.598] Veri �ekildi: �lke=turkey, Tarih=4/1/21, Vaka=3357988, �l�m=31713, �yile�en=3035043
+[2025-05-15T21:30:19.580] PDF raporu olu�turuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-15T21:36:10.801] Veri �ekildi: �lke=italy, Tarih=1/7/21, Vaka=2220361, �l�m=77291, �yile�en=1572015
+[2025-05-15T21:36:14.612] PDF raporu olu�turuldu: reports/CovidReport_italy_1-7-21.pdf
+[2025-05-15T22:06:51.565037200] Veri çekildi: Ülke=turkey, Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-15T22:07:03.255155] PDF raporu oluşturuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-15T22:15:21.005] Veri çekildi: Ülke=turkey, Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-15T22:15:32.757] PDF raporu oluşturuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-15T22:18:35.936] Bu bir test mesajıdır. Türkçe karakterler: ç, ğ, ü, İ, Ş, Ö.
+[2025-05-15T22:20:11.539] Bu bir test mesajıdır. Türkçe karakterler: ç, ğ, ü, İ, Ş, Ö.
+[2025-05-15T22:25:15.775666800] Veri çekildi: Ülke=turkey, Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-15T22:25:28.156324700] PDF raporu oluşturuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-15T23:33:37.353932700] Veri çekildi: Ülke=turkey, Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-15T23:33:49.462266800] PDF raporu oluşturuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-15T23:40:23.418021900] Veri çekildi: Ülke=turkey, Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-15T23:40:35.843118400] PDF raporu oluşturuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-16T00:36:11.893448900] Veri çekildi: Ülke=turkey, Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-16T00:36:24.605877500] PDF raporu oluşturuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-16T01:00:17.677084400] Veri çekildi: Ülke=turkey, Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-16T01:00:30.095344800] PDF raporu oluşturuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-16T01:04:14.117018200] Veri çekildi: Ülke=turkey , Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-16T01:04:25.575390800] PDF raporu oluşturuldu: reports/CovidReport_turkey _4-1-21.pdf
+[2025-05-16T01:13:08.053600800] Veri çekildi: Ülke=turkey, Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-16T01:13:20.955032700] PDF raporu oluşturuldu: reports/CovidReport_turkey_4-1-21.pdf
+[2025-05-16T07:38:43.132] Veri �ekildi: �lke=turkey, Tarih=12/11/21, Vaka=9022223, �l�m=78969, �yile�en=0
+[2025-05-16T07:38:46.189] PDF raporu olu�turuldu: reports/CovidReport_turkey_12-11-21.pdf
+[2025-05-16T07:58:31.971] Veri �ekildi: �lke=france, Tarih=05/12/21, Vaka=0, �l�m=0, �yile�en=0
+[2025-05-16T07:58:32.148] PDF raporu olu�turuldu: reports/CovidReport_france_05-12-21.pdf
+[2025-05-16T08:08:02.813] Veri �ekildi: �lke=ua, Tarih=04/14/21, Vaka=0, �l�m=0, �yile�en=0
+[2025-05-16T08:08:02.999] PDF raporu olu�turuldu: reports/CovidReport_ua_04-14-21.pdf
+[2025-05-16T08:16:47.465] Veri �ekildi: �lke=tr, Tarih=03/16/21, Vaka=0, �l�m=0, �yile�en=0
+[2025-05-16T08:16:47.647] PDF raporu olu�turuldu: reports/CovidReport_tr_03-16-21.pdf
+[2025-05-16T10:14:21.676570100] Veri çekildi: Ülke=TR, Tarih=04/01/21, Vaka=0, Ölüm=0, İyileşen=0
+[2025-05-16T10:14:21.927814300] PDF raporu oluşturuldu: reports/CovidReport_TR_04-01-21.pdf
+[2025-05-16T10:20:13.423108200] PDF raporu oluşturuldu: reports/CovidReport_TR_04-01-21.pdf
+[2025-05-16T10:26:42.604004500] Veri çekildi: Ülke=TR, Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-16T10:26:46.631897800] PDF raporu oluşturuldu: reports/CovidReport_TR_4-1-21.pdf
+[2025-05-16T11:17:46.728140200] Veri çekildi: Ülke=TR, Tarih=4/1/21, Vaka=3357988, Ölüm=31713, İyileşen=3035043
+[2025-05-16T11:17:50.015152400] PDF raporu oluşturuldu: reports/CovidReport_TR_4-1-21.pdf
+[2025-05-16T12:13:56.510274400] Veri çekildi: Ülke=BR, Tarih=12/17/21, Vaka=22213731, Ölüm=617873, İyileşen=0
+[2025-05-16T12:13:58.917953500] PDF raporu oluşturuldu: reports/CovidReport_BR_12-17-21.pdf
+[2025-05-16T12:59:51.384486200] PDF raporu oluşturuldu: reports/CovidReport_FR_5-4-21.pdf
+[2025-05-16T13:02:14.552118500] PDF raporu oluşturuldu: reports/CovidReport_DK_5-7-21.pdf
+[2025-05-16T13:07:29.951407800] PDF raporu oluşturuldu: reports/CovidReport_DK_5-12-21.pdf
+[2025-05-16T13:09:22.181374200] PDF raporu oluşturuldu: reports/CovidReport_DK_5-6-21.pdf
+[2025-05-16T13:12:46.568356600] PDF raporu oluşturuldu: reports/CovidReport_DE_5-6-21.pdf
+[2025-05-16T13:36:49.218835] PDF raporu oluşturuldu: reports/CovidReport_BR_5-7-21.pdf
+[2025-05-16T16:25:30.562490700] PDF raporu oluşturuldu: reports/CovidReport_CN_5-7-21.pdf
+[2025-05-16T23:36:38.542302300] PDF raporu oluşturuldu: reports/CovidReport_BR_5-7-21.pdf
+[2025-05-17T00:48:08.253296600] PDF raporu oluşturuldu: reports/CovidReport_BO_5-15-20.pdf
+[2025-05-17T11:37:21.518475300] PDF raporu oluşturuldu: reports/CovidReport_CN_4-30-21.pdf
+[2025-05-17T23:31:53.902567900] PDF raporu oluşturuldu: reports/CovidReport_AF_5-6-21.pdf
+[2025-05-17T23:37:30.075553300] HATA: java.net.UnknownHostException: disease.sh
+[2025-05-17T23:39:47.081346200] HATA: java.net.UnknownHostException: disease.sh
+[2025-05-17T23:42:58.310945100] PDF raporu oluşturuldu: reports/CovidReport_ES_5-6-21.pdf
